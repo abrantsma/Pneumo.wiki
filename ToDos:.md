@@ -1,4 +1,6 @@
 # TODO:
+* Clean up the repository. (Put unnecessary files in a folder. Put sub-functions in a folder. Write out what things are.)
+* Create a method for testing new versions of eitModelingDifferenceScript_v4.m programmatically. (Like ways to save or export data in order to compare resulting matrices without re-calculating everything every time.)
 * Format the Wiki
 * Actually learn about octave forge parallel package.
 
