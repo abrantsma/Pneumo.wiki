@@ -1,11 +1,13 @@
-Learning to use “parallel” octave forge package:
-General documentation: 
+# Resources
+## Learning to use “parallel” octave forge package:
+### General documentation: 
 http://octave.sourceforge.net/parallel/overview.html
-Parallel “for” loops:
+### Parallel “for” loops:
 http://stackoverflow.com/questions/25018034/octave-parallel-computing-toolbox
-Read this thread at some point and summarize it:
+### Read this thread at some point and summarize it:
 https://lists.gnu.org/archive/html/help-octave/2015-09/msg00189.html
-
+### Read these posts:
+* http://stackoverflow.com/questions/10520495/parallel-computing-in-octave-on-a-single-machine-package-and-example
 
 https://aur.archlinux.org/packages/mpich2/
 https://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf
