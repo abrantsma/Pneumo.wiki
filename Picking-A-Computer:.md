@@ -1,9 +1,12 @@
 # RPi Family:
+
 ## RPi 3:
 + Best
 - On backorder
+
 ## RPi 2:
 + Available
+
 ## RPi Zero:
 + Small
 + Cheap ($5 / Pi)
