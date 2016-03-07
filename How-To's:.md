@@ -31,7 +31,8 @@ Write this:
 #To enable X11 forwarding so octave gui works#
     $ sudo pacman -S xorg xterm xorg-twm xorg-xauth
     $ sudo nano /etc/
-scroll down to near the bottom and edit things to this:
+Scroll down to near the bottom and edit things to this:
+
     #AllowAgentForwarding yes
     AllowTcpForwarding yes
     #GatewayPorts no
