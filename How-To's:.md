@@ -14,7 +14,9 @@
 #To Overclock:#
     $ sudo mv /boot/config.txt /boot/config.txt_bkp # keep a backup of the original config file.
     $ sudo nano /boot/config.txt # create a new boot config file.
+
 Write this:
+
     gpu_mem=64 # or do we want 16? it was 64 in the original config.txt...
     arm_freq=1000
     core_freq=500
