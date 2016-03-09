@@ -34,6 +34,8 @@ But since we have four cores and want to do it for every element of marbleCoord,
     targets = parcellfun(4, @(xyzr)mk_c2f_circ_mapping(img.fwd_model, xyzr), transposed_cells_of_marbleCoord);
     toc()
 
-This should only take 200 seconds!
+This should only take around 200 seconds! (But wound up taking around 240-250 for various reasons like cores running other background processes.)
+
+Right now targets isn't exactly correct because it seems to only save the very last answer... Trying to fix that...
 
 Huge, huge, huge props to [Alberto Andreotti's blog post!](http://alberto-computerengineering.blogspot.com/2013/07/parallel-programming-in-octave.html) No idea how I would have figured this out without it.
