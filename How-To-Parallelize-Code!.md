@@ -30,7 +30,7 @@ But since we have four cores and want to do it for every element of marbleCoord,
 
     targets = cell(1, length(marbleCoord));
     transposed_marbleCoord = transpose(marbleCoord);
-    transposed_cells_of_marbleCoord = num2cell(tp, 1);
+    transposed_cells_of_marbleCoord = num2cell(transposed_marbleCoord, 1);
     tic();
     targets = parcellfun(4, @(xyzr)mk_c2f_circ_mapping(img.fwd_model, xyzr), transposed_cells_of_marbleCoord, "UniformOutput", false);
     for(i = 1:length(marbleCoord))
