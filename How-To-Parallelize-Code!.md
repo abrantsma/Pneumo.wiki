@@ -28,7 +28,8 @@ This works! Although it takes 12-14 seconds...
 
 But since we have four cores and want to do it for every element of marbleCoord, we do:
 
-    transposed_cells_of_marbleCoord = re_written_marbleCoord_generator(); % Might be avoidable or do-able in some other way...
+    transposed_marbleCoord = transpose(marbleCoord);
+    transposed_cells_of_marbleCoord = num2cell(tp, 1);
     tic();
     targets = parcellfun(4, @(xyzr)mk_c2f_circ_mapping(img.fwd_model, xyzr), transposed_cells_of_marbleCoord);
     toc()
