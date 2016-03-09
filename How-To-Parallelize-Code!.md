@@ -33,6 +33,9 @@ But since we have four cores and want to do it for every element of marbleCoord,
     transposed_cells_of_marbleCoord = num2cell(tp, 1);
     tic();
     targets = parcellfun(4, @(xyzr)mk_c2f_circ_mapping(img.fwd_model, xyzr), transposed_cells_of_marbleCoord, "UniformOutput", false);
+    for(i = 1:length(marbleCoord))
+        img.elem_data = img.elem_data + DelC1*targets{i}(:,1);
+    end
     toc()
 
 This should only take around 200 seconds! (But wound up taking around 240-250 for various reasons like cores running other background processes.)
