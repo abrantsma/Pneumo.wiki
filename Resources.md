@@ -2,6 +2,8 @@
 ## Learning to use “parallel” octave forge package:
 ### General documentation: 
 http://octave.sourceforge.net/parallel/overview.html
+### BEST LEAD RIGHT NOW:
+http://alberto-computerengineering.blogspot.com/2013/07/parallel-programming-in-octave.html
 ### Parallel “for” loops:
 http://stackoverflow.com/questions/25018034/octave-parallel-computing-toolbox
 ### Read this thread at some point and summarize it:
