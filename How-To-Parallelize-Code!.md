@@ -36,6 +36,6 @@ But since we have four cores and want to do it for every element of marbleCoord,
 
 This should only take around 200 seconds! (But wound up taking around 240-250 for various reasons like cores running other background processes.)
 
-Right now targets isn't exactly correct because it seems to only save the very last answer... Trying to fix that...
+Right now I'm not sure if targets winds up being correct. It seems to only save the very last answer... Trying to fix that... I'm not sure if initializing it with 'targets = cell(1, length(marbleCoord));' works. I'll figure it out later this week.
 
 Huge, huge, huge props to [Alberto Andreotti's blog post!](http://alberto-computerengineering.blogspot.com/2013/07/parallel-programming-in-octave.html) No idea how I would have figured this out without it.
