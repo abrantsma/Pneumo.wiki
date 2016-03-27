@@ -1,25 +1,25 @@
     $ passwd		# create password for root
     bme462			# enter password	
     bme462			# enter password
-    $ nano /etc/motd	# edit login message to display rpi<##>
+    $ nano /etc/motd	# edit login message to display rpi<##>/ rpi<00>
     $ pacman -Syyuu		# update system
-    $ useradd -m -g users -s /bin/bash rpi<##> # add user
+    $ useradd -m -g users -s /bin/bash rpi<00> # add user
     $ pacman -S sudo	# install sudo
     $ nano /etc/sudoers	# give user sudo rights
-    add 'rpi<##> ALL=(ALL) ALL' under 'root ALL=(ALL) ALL'
-    $ passwd rpi<##>	# add password for new user
-    rpi<##>bme462		# enter password
-    rpi<##>bme462		# enter password
+    add 'rpi<00> ALL=(ALL) ALL' under 'root ALL=(ALL) ALL'
+    $ passwd rpi<00>	# add password for new user
+    rpi<00>bme462		# enter password
+    rpi<00>bme462		# enter password
     $ exit
 
-ssh into rpi<##>@<IP>
+ssh into rpi<00>@<IP>
 
-    $ sudo gpasswd -a rpi<##> audio	# give permission to various functions ...
-    $ sudo gpasswd -a rpi<##> video
-    $ sudo gpasswd -a rpi<##> power
-    $ sudo gpasswd -a rpi<##> wheel
+    $ sudo gpasswd -a rpi<00> audio	# give permission to various functions ...
+    $ sudo gpasswd -a rpi<00> video
+    $ sudo gpasswd -a rpi<00> power
+    $ sudo gpasswd -a rpi<00> wheel
 
-    $ sudo nano /etc/hostname	# change hostname from 'alarmpi' to 'alarmpi<##>'
+    $ sudo nano /etc/hostname	# change hostname from 'alarmpi' to 'alarmpi<00>'
     $ sudo pacman -S octave nfs-utils base-devel openmpi vim gdb bc minicom
     accept default install prefs.
     $ mkdir builds
@@ -51,7 +51,7 @@ pts/1
     $ ssh-keygen -t rsa
     $ ssh-keygen -t dsa
     #Doesnt work...#$ ssh-keygen -t edsa
-    $ cat .ssh/id_rsa.pub | ssh rpi<##>@<IP> 'cat >> .ssh/authorized_keys' # Pair for password-less ssh
+    $ cat .ssh/id_rsa.pub | ssh rpi<00>@<IP> 'cat >> .ssh/authorized_keys' # Pair for password-less ssh
     # current problem seems to be the fact that usernames are different...
     # YES! ^ changed the username to be the same and it works.
     $ octave
