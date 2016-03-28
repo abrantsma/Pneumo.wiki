@@ -3,21 +3,21 @@
     bme462			# enter password
     $ nano /etc/motd	# edit login message to display rpi<##>/ rpi<00>
     $ pacman -Syyuu		# update system
-    $ useradd -m -g users -s /bin/bash rpi<00> # add user
+    $ useradd -m -g users -s /bin/bash rpi00 # add user, has to be the same username for all pis in order to do parallel computing
     $ pacman -S sudo	# install sudo
     $ nano /etc/sudoers	# give user sudo rights
-    add 'rpi<00> ALL=(ALL) ALL' under 'root ALL=(ALL) ALL'
-    $ passwd rpi<00>	# add password for new user
-    rpi<00>bme462		# enter password
-    rpi<00>bme462		# enter password
+    add 'rpi00 ALL=(ALL) ALL' under 'root ALL=(ALL) ALL'
+    $ passwd rpi00	# add password for new user
+    rpi00bme462		# enter password
+    rpi00bme462		# enter password
     $ exit
 
-ssh into rpi<00>@<IP>
+ssh into rpi00@<IP>
 
-    $ sudo gpasswd -a rpi<00> audio	# give permission to various functions ...
-    $ sudo gpasswd -a rpi<00> video
-    $ sudo gpasswd -a rpi<00> power
-    $ sudo gpasswd -a rpi<00> wheel
+    $ sudo gpasswd -a rpi00 audio	# give permission to various functions ...
+    $ sudo gpasswd -a rpi00 video
+    $ sudo gpasswd -a rpi00 power
+    $ sudo gpasswd -a rpi00 wheel
 
     $ sudo nano /etc/hostname	# change hostname from 'alarmpi' to 'alarmpi<00>'
     $ sudo pacman -S octave nfs-utils base-devel openmpi vim gdb bc minicom
