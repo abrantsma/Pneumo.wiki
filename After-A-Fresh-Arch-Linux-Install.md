@@ -33,7 +33,8 @@ ssh into rpi00@<IP>
     $ sudo make install	# like 2 minutes.
     $ nano ~/.rhosts
     Master pi00
-    Slave pi01
+    Slave01 pi01
+
     $ sudo nano /etc/hosts
     add:
     192.168.0.8	Master
