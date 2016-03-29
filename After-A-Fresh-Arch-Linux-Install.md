@@ -34,25 +34,21 @@ ssh into rpi00@<IP>
     $ nano ~/.rhosts
     Master pi00
     Slave01 pi01
-
+    Slave02 pi02
     $ sudo nano /etc/hosts
     add:
-    192.168.0.8	Master
-    192.168.0.14	Slave
+    192.168.0.8	        Master
+    192.168.0.14	Slave01
+    192.168.0.11        Slave02
     $ sudo nano /etc/hosts.allow
     ALL+
     $ sudo nano /etc/securetty
-
-add:
-rsh
-
-rlogin
-
-rexec
-
-pts/0
-
-pts/1
+    add:
+    rsh
+    rlogin
+    rexec
+    pts/0
+    pts/1
 
     $ ssh-keygen -t rsa
     $ ssh-keygen -t dsa
