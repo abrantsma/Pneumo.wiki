@@ -41,17 +41,22 @@ ssh into rpi00@<IP>
     $ sudo nano /etc/hosts.allow
     ALL+
     $ sudo nano /etc/securetty
+
 add:
 rsh
+
 rlogin
+
 rexec
+
 pts/0
+
 pts/1
 
     $ ssh-keygen -t rsa
     $ ssh-keygen -t dsa
     #Doesnt work...#$ ssh-keygen -t edsa
-    $ cat .ssh/id_rsa.pub | ssh rpi<00>@<IP> 'cat >> .ssh/authorized_keys' # Pair for password-less ssh
+    $ cat .ssh/id_rsa.pub | ssh rpi00@<IP> 'cat >> .ssh/authorized_keys' # Pair for password-less ssh
     # current problem seems to be the fact that usernames are different...
     # YES! ^ changed the username to be the same and it works.
     $ octave
