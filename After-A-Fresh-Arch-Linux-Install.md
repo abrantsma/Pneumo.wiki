@@ -72,3 +72,8 @@ ssh into rpi00@<IP>
     $ sudo pacman -S git	# install git so we can quickly pull code.
 
 TODO: ADD MORE STUFF AND FORMAT PROPERLY.
+
+
+'
+Rob made some changes on the master /etc/modules-load.d/rasberrypi.conf and /etc/modprobe.d/fbtft.conf (I think?) look here: https://github.com/notro/fbtft/wiki#make-it-permanent-arch-linux
+'
