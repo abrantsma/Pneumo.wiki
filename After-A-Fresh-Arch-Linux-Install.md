@@ -37,7 +37,7 @@ ssh into rpi00@<IP>
     Slave02 pi02
     $ sudo nano /etc/hosts
     add:
-    192.168.1.118	Master
+    192.168.1.108	Master
     192.168.1.114	Slave01
     192.168.1.111	Slave02
     $ sudo nano /etc/hosts.allow
