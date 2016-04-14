@@ -74,6 +74,8 @@ ssh into rpi00@<IP>
 TODO: ADD MORE STUFF AND FORMAT PROPERLY.
 
 
-'
+`
+Trying to get the touchscreen to work...
 Rob made some changes on the master /etc/modules-load.d/rasberrypi.conf and /etc/modprobe.d/fbtft.conf (I think?) look here: https://github.com/notro/fbtft/wiki#make-it-permanent-arch-linux
-'
+and here: https://www.raspberrypi.org/forums/viewtopic.php?f=64&t=48967
+`
