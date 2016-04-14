@@ -39,7 +39,7 @@ ssh into rpi00@<IP>
     add:
     192.168.1.118	Master
     192.168.1.114	Slave01
-    192.168.1.111       Slave02
+    192.168.1.111	Slave02
     $ sudo nano /etc/hosts.allow
     ALL+
     $ sudo nano /etc/securetty
